@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selah Reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f6,#141011);--ink:light-dark(#1d1718,#f1eae8);--soft:light-dark(#5f5355,#b9aaa8);--red:#c4302b;--band:light-dark(#c4302b,#7e1d1a);--card:light-dark(#ffffff,#1f191a);--line:light-dark(#eadedb,#352b2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.1;margin:0}
+a{color:var(--red)}
+header{background:var(--band);color:#fff}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:12px;padding:22px 0 0}
+.mark{width:44px;height:44px;border-radius:11px;background:#fff;color:var(--red);display:grid;place-items:center;font:700 15px "Source Serif 4",serif}
+.top span{font-weight:600}
+.hero{padding:36px 0 44px}
+.hero h1{font-size:clamp(34px,6vw,52px);font-weight:700}
+.hero p{max-width:620px;margin:14px 0 0;font-size:18px;opacity:.92}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:30px}
+.glance div{background:rgba(255,255,255,.12);border-radius:14px;padding:16px 18px}
+.glance b{display:block;font:600 21px "Source Serif 4",serif;margin-bottom:4px}
+.glance div p{margin:0;font-size:15px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--line)}
+main .wrap{max-width:760px}
+section{padding:34px 0 6px;scroll-margin-top:70px}
+h2{font-size:clamp(26px,4vw,32px);margin-bottom:12px}
+h3{font-size:20px;margin:22px 0 6px}
+ul{padding-left:1.2em}li{margin:6px 0}
+.note{color:var(--soft);font-size:15px}
+.del{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px;margin-top:40px}
+.del h2{color:var(--red)}
+.step{display:flex;gap:14px;margin:16px 0}
+.step i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-style:normal;font-weight:600;display:grid;place-items:center}
+.step p{margin:4px 0 0}
+.mail{font-weight:600}
+footer{margin-top:50px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(min-width:900px){nav{position:sticky}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><div class="mark">S</div><span>Selah Reader</span></div>
+ <div class="hero"><h1>Selah Reader</h1><p>A quiet Bible and book reader for Android. Read the King James, World English and American Standard Bibles offline, add your own books, and listen with natural voices.</p>
+ <div class="glance">
+  <div><b>Free Bibles</b><p>KJV, WEB, ASV and more, offline.</p></div>
+  <div><b>Your books</b><p>EPUB, PDF and text, with notes and highlights.</p></div>
+  <div><b>Selah Pro</b><p>One payment unlocks voices, Sync, Scan text, Export and the full shelf.</p></div>
+ </div></div>
+</div></header>
+<main><div class="wrap">
+<section><h2>Get Selah</h2><p>Selah Reader is coming to Google Play.</p></section>
+<section><h2>Privacy</h2><p>Selah keeps your reading on your phone. Read the <a href="privacy">privacy policy</a>, which also explains how to <a href="privacy#delete">delete your account</a>.</p></section>
+<section><h2>Contact</h2><p>denpub · <span class="mail">makhovot@gmail.com</span></p></section>
+</div></main>
+<footer><div class="wrap">denpub · makhovot@gmail.com · Selah Reader</div></footer>
+</body>
+</html>
